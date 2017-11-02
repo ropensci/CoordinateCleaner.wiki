@@ -5,4 +5,4 @@ CoordinateCleaner is an R-package and shiny app to automatically clean geographi
 * [Quick-start: How to run CoordinateCleaner](https://github.com/azizka/CoordinateCleaner/wiki/1.-Quick-start:-How-to-run-CoordinateCleaner)
 * [Identifying problematic records: `CleanCoordinates`](https://github.com/azizka/CoordinateCleaner/wiki/_new?wiki%5Bname%5D=_Sidebar)
 * [Identifying problematic data sets: `CleanCoordinatesDS`](https://github.com/azizka/CoordinateCleaner/wiki/3.-Identifying-problematic-data-set:-CleanCoordinatesDS)
-* [Pipe-compatible (%>%) CoordinateCleaner]
+* [Pipe and tidyverse compatible CoordinateCleaner]()
