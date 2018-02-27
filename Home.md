@@ -7,4 +7,4 @@ CoordinateCleaner is an R-package and shiny app to automatically clean geographi
 * [Identifying problematic data sets: `CleanCoordinatesDS`](https://github.com/azizka/CoordinateCleaner/wiki/3.-Identifying-problematic-data-set:-CleanCoordinatesDS)
 * [Pipe and tidyverse compatible CoordinateCleaner](https://github.com/azizka/CoordinateCleaner/wiki/4.-Pipe-and-tidyverse-compatible-CoordinateCleaner)
 
-***Please find a detailed tutorial on how to clean occurrence records (e.g. from GBIF) [here](https://github.com/azizka/CoordinateCleaner/Tutorials/Cleaning_GBIF_data_with_CoordinateCleaner.pdf) and how to clean fossil data (e.g. from PBDB) [here](https://github.com/azizka/CoordinateCleaner/Tutorials/Cleaning_PBDB_fossils_with_CoordinateCleaner.pdf).***
+***Please find a detailed tutorial on how to clean occurrence records (e.g. from GBIF) [here](https://github.com/azizka/CoordinateCleaner/blob/master/Tutorials/Cleaning_GBIF_data_with_CoordinateCleaner.pdf) and how to clean fossil data (e.g. from PBDB) [here](https://github.com/azizka/CoordinateCleaner/blob/master/Tutorials/Cleaning_PBDB_fossils_with_CoordinateCleaner.pdf).***
